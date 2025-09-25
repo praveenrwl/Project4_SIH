@@ -1,0 +1,8 @@
+# Remove these if present
+sihenv/
+notes.txt
+__pycache__/
+*.pyc
+.env
+*.csv
+*.db

@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+sentence-transformers
+elasticsearch>=8.0.0
+pandas
+tqdm
+python-multipart
+pip install streamlit pandas sentence-transformers psycopg2-binary
